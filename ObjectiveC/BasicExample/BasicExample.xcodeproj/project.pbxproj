@@ -8,16 +8,20 @@
 
 /* Begin PBXBuildFile section */
     A0A20B482294840C00D74C0A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A0A20B2B2294838E00D74C0A /* AppDelegate.m */; };
+    A0A20B522294842100D74C0A /* IMASceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A0A20B512294842000D74C0A /* IMASceneDelegate.m */; };
     A0A20B492294840E00D74C0A /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A0A20B2E2294838E00D74C0A /* ViewController.m */; };
     A0A20B4A2294840F00D74C0A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = A0A20B2F2294838E00D74C0A /* main.m */; };
     A0A20B4C2294841900D74C0A /* ViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = A0A20B2D2294838E00D74C0A /* ViewController.h */; };
     A0A20B4D2294841D00D74C0A /* AppDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = A0A20B2A2294838E00D74C0A /* AppDelegate.h */; };
+    A0A20B532294842100D74C0A /* IMASceneDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = A0A20B502294842000D74C0A /* IMASceneDelegate.h */; };
     EA5E1646DE0F6BC6B6E9BB54 /* GoogleInteractiveMediaAdsTvOS in Frameworks */ = {isa = PBXBuildFile; productRef = B5AD2FC17935DC25937F3437 /* GoogleInteractiveMediaAdsTvOS */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
     A0A20B2A2294838E00D74C0A /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
     A0A20B2B2294838E00D74C0A /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+    A0A20B502294842000D74C0A /* IMASceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IMASceneDelegate.h; sourceTree = "<group>"; };
+    A0A20B512294842000D74C0A /* IMASceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = IMASceneDelegate.m; sourceTree = "<group>"; };
     A0A20B2C2294838E00D74C0A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
     A0A20B2D2294838E00D74C0A /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
     A0A20B2E2294838E00D74C0A /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
@@ -42,6 +46,8 @@
       children = (
         A0A20B2A2294838E00D74C0A /* AppDelegate.h */,
         A0A20B2B2294838E00D74C0A /* AppDelegate.m */,
+        A0A20B502294842000D74C0A /* IMASceneDelegate.h */,
+        A0A20B512294842000D74C0A /* IMASceneDelegate.m */,
         A0A20B2C2294838E00D74C0A /* Info.plist */,
         A0A20B2D2294838E00D74C0A /* ViewController.h */,
         A0A20B2E2294838E00D74C0A /* ViewController.m */,
@@ -82,6 +88,7 @@
       buildActionMask = 2147483647;
       files = (
         A0A20B4D2294841D00D74C0A /* AppDelegate.h in Headers */,
+        A0A20B532294842100D74C0A /* IMASceneDelegate.h in Headers */,
         A0A20B4C2294841900D74C0A /* ViewController.h in Headers */,
       );
       runOnlyForDeploymentPostprocessing = 0;
@@ -160,6 +167,7 @@
       buildActionMask = 2147483647;
       files = (
         A0A20B482294840C00D74C0A /* AppDelegate.m in Sources */,
+        A0A20B522294842100D74C0A /* IMASceneDelegate.m in Sources */,
         A0A20B492294840E00D74C0A /* ViewController.m in Sources */,
         A0A20B4A2294840F00D74C0A /* main.m in Sources */,
       );
