@@ -9,12 +9,14 @@
 /* Begin PBXBuildFile section */
     4285356C60B3C3081586F122 /* GoogleInteractiveMediaAdsTvOS in Frameworks */ = {isa = PBXBuildFile; productRef = D85DABD992637EAFE8A9C699 /* GoogleInteractiveMediaAdsTvOS */; };
     D29E2F912343D41E004ECBC9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D29E2F902343D41E004ECBC9 /* AppDelegate.swift */; };
+    D29E2F952343D41E004ECBC9 /* IMASceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D29E2F942343D41E004ECBC9 /* IMASceneDelegate.swift */; };
     D29E2F932343D41E004ECBC9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D29E2F922343D41E004ECBC9 /* ViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
     D29E2F8D2343D41E004ECBC9 /* BasicExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BasicExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
     D29E2F902343D41E004ECBC9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+    D29E2F942343D41E004ECBC9 /* IMASceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMASceneDelegate.swift; sourceTree = "<group>"; };
     D29E2F922343D41E004ECBC9 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
     D29E2F992343D420004ECBC9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -59,6 +61,7 @@
       isa = PBXGroup;
       children = (
         D29E2F902343D41E004ECBC9 /* AppDelegate.swift */,
+        D29E2F942343D41E004ECBC9 /* IMASceneDelegate.swift */,
         D29E2F922343D41E004ECBC9 /* ViewController.swift */,
         D29E2F992343D420004ECBC9 /* Info.plist */,
       );
@@ -171,6 +174,7 @@
       buildActionMask = 2147483647;
       files = (
         D29E2F932343D41E004ECBC9 /* ViewController.swift in Sources */,
+        D29E2F952343D41E004ECBC9 /* IMASceneDelegate.swift in Sources */,
         D29E2F912343D41E004ECBC9 /* AppDelegate.swift in Sources */,
       );
       runOnlyForDeploymentPostprocessing = 0;
